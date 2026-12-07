@@ -232,6 +232,7 @@ enum class MyTopFilter {
 enum class PlayerStyle {
     OLD,
     NEW,
+    PIXEL,
 }
 
 enum class MiniPlayerStyle {
