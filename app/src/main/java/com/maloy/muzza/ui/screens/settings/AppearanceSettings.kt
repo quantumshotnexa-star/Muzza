@@ -373,11 +373,12 @@ fun AppearanceSettings(
             title = { Text(stringResource(R.string.player_style)) },
             icon = { Icon(painterResource(R.drawable.play), null) },
             selectedValue = playerStyle,
-            values = listOf(PlayerStyle.OLD, PlayerStyle.NEW),
+            values = listOf(PlayerStyle.OLD, PlayerStyle.NEW, PlayerStyle.PIXEL),
             valueText = {
                 when (it) {
                     PlayerStyle.OLD -> stringResource(R.string.player_style_old)
                     PlayerStyle.NEW -> stringResource(R.string.player_style_new)
+                    PlayerStyle.PIXEL -> stringResource(R.string.player_style_pixel)
                 }
             },
             onValueSelected = onPlayerStyle
