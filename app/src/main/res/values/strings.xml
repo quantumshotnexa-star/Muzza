@@ -358,6 +358,7 @@
     <string name="player_style">Player style</string>
     <string name="player_style_old">Old</string>
     <string name="player_style_new">New</string>
+    <string name="player_style_pixel">Pixel</string>
     <string name="follow_theme">Follow theme</string>
     <string name="gradient">Gradient</string>
     <string name="blur">Blur</string>
