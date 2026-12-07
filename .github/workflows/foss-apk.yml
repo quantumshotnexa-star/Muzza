@@ -7,7 +7,7 @@ on:
       - freebuff/pixel-player
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -29,9 +29,14 @@ jobs:
       - name: Build foss debug APK
         run: ./gradlew :app:assembleFossDebug -DskipFormatKtlint
 
-      - name: Upload APK
+      - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: Muzza-Pixel-foss-debug
           path: app/build/outputs/apk/foss/debug/*.apk
           if-no-files-found: error
+
+      - name: Attach APK to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload pixel-player app/build/outputs/apk/foss/debug/app-foss-debug.apk --clobber
